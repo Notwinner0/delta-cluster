@@ -19,7 +19,8 @@ actions:
     kind: github/pullrequest
     scmid: default
     spec:
-      automerge: false
+      merge:
+        strategy: manual
       mergemethod: squash
       description: |
         ## Update cert-manager
@@ -51,4 +52,4 @@ targets:
     sourceid: cert-managerVersion
     spec:
       file: "clusters/delta/infrastructure/cert-manager/cert-manager-helmrelease.yaml"
-      key: "spec.chart.spec.version"
+      key: "$.spec.chart.spec.version"
