@@ -6,7 +6,6 @@ scms:
     spec:
       owner: '{{ .scm.github.owner }}'
       commitusingapi: true
-      workingbranch: true 
       email: '{{ .scm.github.email }}'
       repository: '{{ .scm.github.repository }}'
       token: '{{ requiredEnv "GITHUB_TOKEN" }}'
