@@ -35,7 +35,7 @@ sources:
     name: Get latest cert-manager Helm chart version
     kind: helmchart
     spec:
-      url: https://charts.jetstack.io
+      url: oci://quay.io/jetstack/charts
       name: cert-manager
       versionfilter:
         kind: semver
